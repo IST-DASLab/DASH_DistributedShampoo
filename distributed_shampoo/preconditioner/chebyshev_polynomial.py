@@ -3,7 +3,7 @@ import torch
 from torch import Tensor
 from torch.amp import autocast
 import torch.amp as amp
-import nvtx
+# import nvtx
 from .chebyshev_triton import clenshaw_kernel_launcher
 
 def clenshaw_v1_1(A: Tensor, coeffs: Tensor, dtype: torch.dtype):
